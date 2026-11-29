@@ -11,9 +11,3 @@ Left and right default:
 rm -rf .build ; util/docker_build.sh handwired/wylderbuilds/5x6:default
 sleep 5 ; picotool load -v handwired_wylderbuilds_5x6_default.uf2 ; picotool reboot
 ```
-
-Left or right macos:
-```sh
-rm -rf .build ; util/docker_build.sh handwired/wylderbuilds/5x6:macos
-sleep 5 ; picotool load -v handwired_wylderbuilds_5x6_macos.uf2 ; picotool reboot
-```
