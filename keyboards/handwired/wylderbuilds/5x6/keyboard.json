@@ -16,6 +16,11 @@
     "rows": 12,
     "columns": 6
   },
+  "host": {
+    "default": {
+      "nkro": true
+    }
+  },
   "layouts": {
     "LAYOUT_5x6": {
       "layout": [
