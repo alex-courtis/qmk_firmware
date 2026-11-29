@@ -10,5 +10,10 @@
 		"LAYOUT_5x6_6": {
 			"layout": [{"matrix": [0,0], "x": 0, "y": 0}]
 		}
-	}
+	},
+    "host": {
+        "default": {
+            "nkro": true
+        }
+    }
 }
