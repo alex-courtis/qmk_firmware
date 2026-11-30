@@ -1,4 +1,5 @@
 {
+    "$schema": "../../../../data/schemas/keyboard.jsonschema",
     "manufacturer": "RR",
     "maintainer": "amc",
     "processor": "RP2040",
@@ -20,11 +21,6 @@
                     "y": 0
                 }
             ]
-        }
-    },
-    "host": {
-        "default": {
-            "nkro": true
         }
     },
     "features": {
