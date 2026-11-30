@@ -1,19 +1,47 @@
 {
-	"manufacturer": "RR",
-	"maintainer": "amc",
-	"usb": {
+    "manufacturer": "RR",
+    "maintainer": "amc",
+    "processor": "RP2040",
+    "bootloader": "rp2040",
+    "usb": {
         "vid": "0x444D",
         "pid": "0x3536",
-		"device_version": "1.0.0"
-	},
-	"layouts": {
-		"LAYOUT_5x6_6": {
-			"layout": [{"matrix": [0,0], "x": 0, "y": 0}]
-		}
-	},
+        "device_version": "1.0.0"
+    },
+    "layouts": {
+        "LAYOUT_5x6_6": {
+            "layout": [
+                {
+                    "matrix": [
+                        0,
+                        0
+                    ],
+                    "x": 0,
+                    "y": 0
+                }
+            ]
+        }
+    },
     "host": {
         "default": {
             "nkro": true
+        }
+    },
+    "features": {
+        "bootmagic": false,
+        "mousekey": false,
+        "extrakey": true,
+        "console": false,
+        "command": false,
+        "nkro": true,
+        "backlight": false,
+        "rgblight": false,
+        "audio": false
+    },
+    "split": {
+        "enabled": true,
+        "serial": {
+            "driver": "vendor"
         }
     }
 }
