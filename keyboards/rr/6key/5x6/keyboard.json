@@ -27,6 +27,11 @@
             "driver": "vendor"
         }
     },
+    "diode_direction": "COL2ROW",
+    "matrix_pins": {
+        "rows": ["GP21", "GP20", "GP19", "GP18", "GP17", "GP16"],
+        "cols": ["GP15", "GP14", "GP13", "GP12", "GP11", "GP10"]
+    },
     "layouts": {
         "LAYOUT_5x6": {
             "layout": [
