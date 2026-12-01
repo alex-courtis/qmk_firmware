@@ -2,6 +2,7 @@
     "$schema": "../../../../data/schemas/keyboard.jsonschema",
     "manufacturer": "RR",
     "maintainer": "amc",
+    "keyboard_name": "5x6",
     "processor": "RP2040",
     "bootloader": "rp2040",
     "usb": {

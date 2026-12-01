@@ -14,6 +14,8 @@
 #define MATRIX_ROWS 12
 #define MATRIX_COLS 6
 
+// TODO this should be movable to config split
+
 // wiring of each half
 #define MATRIX_ROW_PINS { GP21, GP20, GP19, GP18, GP17, GP16 }
 #define MATRIX_COL_PINS { GP15, GP14, GP13, GP12, GP11, GP10 }
@@ -21,17 +23,7 @@
 // diode direction placement
 #define DIODE_DIRECTION COL2ROW
 
-// TAP_MILLISEC: 200
-#define TAPPING_TERM 200
+// TODO find the pin for this or have two maps or pass in a -D
+// TODO put l/r in product
+// #define MASTER_RIGHT
 
-// DOUBLE_TAP_MILLISEC: 150
-#define QUICK_TAP_TERM 150
-
-// consume on down
-#define HOLD_ON_OTHER_KEY_PRESS
-
-// consume on up
-// #define PERMISSIVE_HOLD
-
-// KEY on release without consumption
-// #define RETRO_TAPPING
