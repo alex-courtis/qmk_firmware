@@ -1,13 +1,9 @@
-Source provided by the fantastic folks at https://k33b.com
-
-Clean required as some generated artifacts like `info_config.h` are not regenerated.
-
 Bootloader: fn-equals
-Default: left half bottom left
-Gaming:  left halp bottom right
 
-Left or right default:
 ```sh
 rm -rf .build ; util/docker_build.sh k33b/6key/5x6:default
+```
+
+```sh
 sleep 5 ; picotool load -v k33b_6key_5x6_default.uf2 ; picotool reboot
 ```
