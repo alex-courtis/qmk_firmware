@@ -23,6 +23,9 @@
     },
     "split": {
         "enabled": true,
+        "handedness": {
+            "pin": "GP27"
+        },
         "serial": {
             "driver": "vendor"
         }

@@ -8,8 +8,3 @@
 #define SERIAL_USART_FULL_DUPLEX
 #define SERIAL_USART_TX_PIN GP0
 #define SERIAL_USART_RX_PIN GP1
-
-// TODO find the pin for this or have two maps or pass in a -D
-// TODO put l/r in product
-// #define MASTER_RIGHT
-
