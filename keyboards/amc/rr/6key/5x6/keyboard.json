@@ -2,7 +2,7 @@
     "manufacturer": "RR",
     "keyboard_name": "5x6",
     "maintainer": "amc",
-    "$schema": "../../../../data/schemas/keyboard.jsonschema",
+    "$schema": "../../../../../data/schemas/keyboard.jsonschema",
     "bootloader": "rp2040",
     "diode_direction": "COL2ROW",
     "features": {
