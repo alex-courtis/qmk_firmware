@@ -1,7 +1,5 @@
 #pragma once
 
-// TODO move this to a common dfk.h
-
 // TAP_MILLISEC: 200
 #define TAPPING_TERM 200
 
