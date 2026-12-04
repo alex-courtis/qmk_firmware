@@ -14,3 +14,5 @@ Left gaming:
 util/docker_build.sh handwired/dactyl_manuform/6x6:gaming:flash
 ```
 
+
+TODO: define this as its own keyboard
