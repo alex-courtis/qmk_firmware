@@ -1,0 +1,1 @@
+keyboards/amc/k33b/6key/5x6/keymaps/default/build-flash.sh

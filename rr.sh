@@ -1,0 +1,1 @@
+keyboards/amc/rr/6key/5x6/keymaps/default/build-flash.sh

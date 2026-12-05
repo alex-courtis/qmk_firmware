@@ -1,0 +1,1 @@
+keyboards/amc/ohkeycaps/6key/6x6/keymaps/default-left/build-flash.sh

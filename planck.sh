@@ -1,0 +1,1 @@
+keyboards/amc/zsa/planck_ez/keymaps/amc/build-flash.sh
